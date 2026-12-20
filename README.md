@@ -1,7 +1,20 @@
 # osu-Skin-Background-Tool
 A tool that I made using chatgpt that reads what skin you use and changes the osu background to the background in the skin.
 
-Before you use it you HAVE to put the file in C:\Users\(your account here)\AppData\Local\osu!    OR   Wherever your osu! is installed. (where osu!.exe is)
+
+
+PREREQUISITES (dunno if i type that right, lazy tho)
+________________________________________________________
+Install python from their website.
+Open powershell or cmd and run "py -m pip install Pillow"
+
+
+
+
+INSTALL
+________________________________________________________
+
+Before you use it you HAVE to put the file in C:\Users\(your account here)\AppData\Local\osu!    OR    Wherever your osu! is installed. (where osu!.exe is)
 
 On top of that, before it works you have to go into the python file, go to line 18 and change the area (insert your username here) to the same thing as what is in your osu folder's cfg for you.
 
