@@ -26,3 +26,5 @@ One last thing, it won't EVER be the first background to show up. When the song 
 Before you use another background I HIGHLY recommend restoring the old ones first and then re-replacing.
 
 Almost forgot AGAIN you need seasonal backgrounds on always.
+
+For those that don't feel like going to their root directory, on windows at least you can use shortcuts. Right-click the python file after everything is setup and create a shortcut. After that you can move it to your desktop next to the osu! shortcut and be able to access it easily.
