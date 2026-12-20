@@ -24,3 +24,5 @@ After that, just make sure you are using a skin with a background.
 One last thing, it won't EVER be the first background to show up. When the song cycles it should turn into the background you want.
 
 Before you use another background I HIGHLY recommend restoring the old ones first and then re-replacing.
+
+Almost forgot AGAIN you need seasonal backgrounds on always.
